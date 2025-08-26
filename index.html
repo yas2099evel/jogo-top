@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jogo da Memória</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- PÁGINA INICIAL -->
+  <div id="start-screen">
+    <h1>Bem-vindo ao Jogo da Memória</h1>
+    <button id="start-button">Começar Jogo</button>
+  </div>
+
+  <!-- ÁREA DO JOGO (inicialmente oculta) -->
+  <div id="game-screen" style="display: none;">
+    <!-- Header com placar e tempo -->
+    <div id="top-bar">
+      <h1>Jogo da Memória</h1>
+      <div id="timer-box">⏱️ <span id="timer">0</span>s</div>
+    </div>
+
+    <!-- Placar -->
+    <div id="score-box">
+      Pontos: <span id="score">0</span>
+    </div>
+
+    <!-- Tabuleiro do jogo -->
+    <div id="game"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+/* ---------- GERAL ---------- */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #ffe4e9; /* rosa bebê */
+  color: #c71585; /* rosa escuro */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+}
+
+/* ---------- PÁGINA INICIAL ---------- */
+#start-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+}
+
+#start-screen h1 {
+  font-size: 2.8rem;
+  margin-bottom: 30px;
+}
+
+#start-button {
+  padding: 15px 40px;
+  font-size: 1.4rem;
+  background-color: #f8a5c2; /* rosa médio */
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#start-button:hover {
+  background-color: #d36ba6; /* rosa escuro */
+}
+
+/* ---------- ÁREA DO JOGO ---------- */
+#game-screen {
+  width: 100%;
+  max-width: 800px;
+  padding: 20px;
+}
+
+/* Topo com título e cronômetro */
+#top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+#top-bar h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+#timer-box {
+  font-size: 1.5rem;
+  background-color: #ffd6e7;
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: 2px solid #d36ba6;
+}
+
+/* Placar */
+#score-box {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  background-color: #fff0f5;
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: 2px solid #d36ba6;
+  display: inline-block;
+}
+
+/* Tabuleiro */
+#game {
+  display: grid;
+  grid-template-columns: repeat(6, 130px); /* 6 colunas para mais cartas */
+  gap: 20px;
+  justify-content: center;
+}
+
+/* Cartas (botões) */
+#game button {
+  width: 130px;
+  height: 130px;
+  font-size: 3rem;
+  cursor: pointer;
+  border: 3px solid #d36ba6; /* rosa escuro */
+  border-radius: 10px;
+  background-color: #fff0f5; /* carta virada */
+  transition: background-color 0.3s;
+}
+
+#game button:hover {
+  background-color: #ffd6e7; /* hover levemente mais escuro */
+}
